@@ -22,14 +22,14 @@
 .fv__photo img.is-on { opacity: 1; }
 .fv__photo img:nth-child(1) { object-position: 85% 50%; }   
 .fv__photo img:nth-child(2) { object-position: 70% 0; filter: saturate(0.85); }   
-.fv__catch { position: absolute; z-index: 2; left: calc(var(--gutter) + 6px); top: 55%; font-size: var(--fs-fv); font-weight: 500; line-height: 1.6; letter-spacing: 0.06em; animation: fv-in 1.2s var(--ease) 0.4s both; }
+.fv__catch { position: absolute; z-index: 2; left: calc(var(--gutter) + 6px); top: 55%; max-width: 7.8em; font-size: var(--fs-fv); font-weight: 500; line-height: 1.6; letter-spacing: 0.06em; animation: fv-in 1.2s var(--ease) 0.4s both; }
 @keyframes fv-in { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
 .fv__photo { animation: fv-photo-in 1.2s var(--ease) both; }
 @keyframes fv-photo-in { from { opacity: 0; } to { opacity: 1; } }
 body:has(.loading) .fv__photo, body:has(.loading) .fv__catch { animation-delay: calc(var(--loading-dur) + 0.2s); }
 @media (min-width: 960px) {
   .fv__photo { top: 17.6%; bottom: 9.7%; left: 10%; right: 10%; height: auto; border-radius: var(--radius-fv); clip-path: polygon(25.6% 0, 100% 0, 100% 100%, 0 100%, 0 56%); }
-  .fv__catch { top: auto; left: 5.3%; bottom: 9%; max-width: 7.8em; }
+  .fv__catch { top: auto; left: 5.3%; bottom: 9%; }
 }
 
 .loading { background: var(--c-sub); color: var(--c-sub); }
