@@ -1,0 +1,93 @@
+:root {
+  
+  --c-base: #ffffff;
+  --c-sub: #1348dd;
+  --c-sub-deep: #103dbc;
+  --c-sub-ink: #0c2f90;
+  --c-sub-ghost: rgba(255, 255, 255, 0.16);
+  --c-accent: #000000;
+  --c-city: color-mix(in srgb, var(--c-sub) 78%, #000);   
+  --c-pale: #edf1fc;
+  --c-box: #f4f5f5;   
+  --c-city-pale: #d5d8d8;   
+  --c-ink: #222424;
+  --c-ink-soft: #5f6061;
+  --c-line: #d8dce4;
+  --c-dark: #111111;
+  --c-dark-text: #ffffff;
+  --c-dark-soft: rgba(255, 255, 255, 0.64);
+  --c-dark-ghost: rgba(255, 255, 255, 0.14);
+  --c-on-photo: #ffffff;
+  --c-shade: rgba(8, 14, 36, 0.62);
+  --c-shade-0: rgba(8, 14, 36, 0);
+  --c-shade-side: rgba(12, 26, 69, 0.86);
+  --c-ph-1: #c9d1df;
+  --c-ph-2: #8e9bb3;
+
+  
+  --ff-body: "Noto Sans JP", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+  --ff-en: "Plus Jakarta Sans", "Helvetica Neue", Arial, sans-serif;
+  --ff-min: "Shippori Mincho B1", "Hiragino Mincho ProN", "Yu Mincho", serif;
+
+  
+  --fs-body: 15px;
+  --fw-body: 500;
+  --lh-body: 2;
+  --ls-body: 0.06em;
+  --fs-small: 13px;
+  --fs-label: 14px;
+  --fs-nav: 14px;
+  --fs-input: 16px;
+  --fs-lead: clamp(22px, 2.8vw, 42px);
+  --lh-lead: 1.6;
+  --fs-head: clamp(20px, 2.2vw, 30px);
+  --fs-h2: clamp(24px, 2.4vw, 32px);   
+  --lh-head: 1.5;
+  --fs-en-l: clamp(40px, 6.4vw, 112px);
+  --lh-en: 0.9;
+  --ls-en: -0.04em;
+
+  
+  --sp-1: 8px;
+  --sp-p: 16px;
+  --sp-b: 32px;
+  --sp-g: 48px;
+  --sp-s: 80px;
+  --sec-y: 96px;
+  --gutter: 20px;
+  --frame: 10px;
+  --wrap: 1200px;
+  --radius: 16px;
+
+  
+  --header-h: 64px;
+  --btn-arw: 40px;
+  --label-col: 7em;
+  --radius-fv: 16px;   
+  --fs-fv: clamp(36px, 13.3vw, 60px);   
+  --city-dur: 10s;   
+
+  
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-rv: 0.9s;
+  --loading-dur: 2s;   
+}
+@media (min-width: 960px) {
+  :root {
+    --fs-body: 16px;
+    --sp-p: 20px;
+    --sp-b: 40px;
+    --sp-g: 64px;
+    --sp-s: 120px;
+    --sec-y: 160px;
+    --gutter: 60px;
+    --radius-fv: 40px;
+    --fs-fv: clamp(56px, 6.4vw, 96px);
+    --frame: 16px;
+    --header-h: 88px;
+    --btn-arw: 46px;
+  }
+}
+@media (min-width: 1600px) {
+  :root { --fs-body: 17px; --wrap: 1400px; --sp-s: 140px; --sec-y: 190px; }
+}
